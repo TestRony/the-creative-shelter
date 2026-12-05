@@ -1,0 +1,112 @@
+.lost-room {
+  background: var(--cream, #fff5e6);
+  color: var(--ink, #202020);
+  min-block-size: min(47rem, 85svh);
+  display: grid;
+  align-items: center;
+  padding: clamp(6.5rem, 12vw, 10rem) clamp(1.125rem, 6vw, 6rem) clamp(3rem, 7vw, 6.5rem);
+}
+
+.lost-room__interior {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr);
+  gap: clamp(1rem, 4vw, 5.25rem);
+  align-items: center;
+  width: min(100%, 76rem);
+  margin-inline: auto;
+  border-block-start: 1px solid #e8dccb;
+  padding-block-start: clamp(2rem, 5vw, 4.5rem);
+}
+
+.lost-room__label {
+  margin: 0 0 1.5rem;
+  letter-spacing: .13em;
+  font-size: .72rem;
+  font-weight: 750;
+}
+
+.lost-room__label::before {
+  display: inline-block;
+  content: "";
+  width: .55rem;
+  height: .55rem;
+  margin-inline-end: .7rem;
+  border-radius: 50%;
+  background: var(--orange, #ff7a30);
+}
+
+.lost-room h1 {
+  max-width: 13ch;
+  margin: 0 0 2rem;
+  font-family: var(--display, sans-serif);
+  font-size: clamp(2.75rem, 6.3vw, 6.4rem);
+  font-weight: 700;
+  line-height: .96;
+  letter-spacing: -.075em;
+  text-wrap: balance;
+}
+
+.lost-room__back {
+  display: inline-flex;
+  flex-direction: row-reverse;
+  align-items: center;
+  justify-content: center;
+  gap: .55rem;
+  min-block-size: 3rem;
+  padding: .6rem 1rem;
+  border: 1px solid var(--ink, #202020);
+  border-radius: 100vmax;
+  background: var(--orange, #ff7a30);
+  color: var(--ink, #202020);
+  text-decoration: none;
+  font-size: .88rem;
+  font-weight: 700;
+}
+
+.lost-room__back:hover {
+  background: var(--ink, #202020);
+  color: var(--cream, #fff5e6);
+}
+
+.lost-room__back svg {
+  inline-size: 1.18rem;
+  flex-shrink: 0;
+}
+
+.lost-room__art {
+  position: relative;
+  width: 100%;
+  max-width: 34rem;
+  margin-inline: auto;
+}
+
+.lost-room__map {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.lost-room__note {
+  position: absolute;
+  inset: 22% 17% auto auto;
+  font-family: var(--hand, cursive);
+  font-size: clamp(1rem, 2.5vw, 2.25rem);
+  transform: rotate(-8deg);
+}
+
+.lost-room__animal {
+  position: absolute;
+  display: block;
+  inset: auto auto 16% 61%;
+  width: 21%;
+}
+
+@media (max-width: 44rem) {
+  .lost-room__interior {
+    grid-template-columns: 1fr;
+  }
+
+  .lost-room__art {
+    max-width: 23rem;
+  }
+}

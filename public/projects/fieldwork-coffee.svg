@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img">
+  <title>Fieldwork coffee bag and takeaway cup</title>
+  <defs>
+    <filter id="shadow" x="-50%" y="-50%" width="220%" height="220%">
+      <feDropShadow dx="6" dy="19" stdDeviation="13" flood-color="#1a1022" flood-opacity=".27"/>
+    </filter>
+    <linearGradient id="paper" x2="1" y2="1">
+      <stop stop-color="#fff" stop-opacity=".23"/>
+      <stop offset=".5" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#191225" stop-opacity=".10"/>
+    </linearGradient>
+
+  </defs>
+  <rect width="800" height="600" fill="#efb940"/>
+
+<path d="M0 170 800 5v-5H0Z" fill="#ffc760" opacity=".34"/>
+<path d="M8 520 529 600h271V253Z" fill="#d39929" opacity=".39"/>
+<g transform="translate(118 157) rotate(-12 138 184)" filter="url(#shadow)">
+  <path d="M21 12h240l16 47-8 288-29 19H23L4 343 0 57Z" fill="#f5c340"/>
+  <path d="M21 12h240l16 47H0Z" fill="#dfab33"/>
+  <path d="M10 45h252M12 38h244" fill="none" stroke="#781b27" stroke-opacity=".39" stroke-width="2"/>
+  <path d="M16 343h246l-22 23H23Z" fill="#dea72c"/>
+  <path d="M23 62 14 324m249-260 4 262" fill="none" stroke="#ecab2e" stroke-width="3"/>
+  <path d="M0 57h277l-8 290-29 19H23L4 343Z" fill="url(#paper)"/>
+  <g transform="translate(142 167)" color="#5d172d">
+<g fill="none" stroke="currentColor">
+  <circle cx="0" cy="0" r="65" stroke-width="5"/>
+  <circle cx="0" cy="0" r="48" stroke-width="2"/>
+  <path d="M0-57 15-17 55 0 14 15 0 56-15 14-54 0-15-17Z" fill="currentColor"/>
+  <path d="m-27-27 54 54m0-54-54 54" stroke-width="2"/>
+</g>
+</g>
+  <text x="27" y="276" fill="#59162a" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="900" letter-spacing="-1.5">FIELDWORK</text>
+  <text x="44" y="299" fill="#59162a" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="700" letter-spacing="1.35">COFFEE FOR THE LONG WAY HOME</text>
+  <path d="M74 316h129" stroke="#59162a" stroke-width="1"/>
+</g>
+<g transform="translate(476 224) rotate(13 101 124)" filter="url(#shadow)">
+  <path d="M9 44h181l-20 204q-68 21-141 0Z" fill="#59162a"/>
+  <path d="M9 44h181l-20 204q-68 21-141 0Z" fill="url(#paper)"/>
+  <ellipse cx="100" cy="42" rx="102" ry="20" fill="#401022"/>
+  <path d="M0 39l5-19q93-34 191 0l6 19q-110 27-202 0Z" fill="#4b1725"/>
+  <ellipse cx="98" cy="19" rx="91" ry="12" fill="#6b2930"/>
+  <path d="M24 21q81-18 152-1" fill="none" stroke="#994c49" stroke-width="2"/>
+  <g transform="translate(100 133) scale(.58)" color="#f8c545">
+<g fill="none" stroke="currentColor">
+  <circle cx="0" cy="0" r="65" stroke-width="5"/>
+  <circle cx="0" cy="0" r="48" stroke-width="2"/>
+  <path d="M0-57 15-17 55 0 14 15 0 56-15 14-54 0-15-17Z" fill="currentColor"/>
+  <path d="m-27-27 54 54m0-54-54 54" stroke-width="2"/>
+</g>
+</g>
+  <text x="36" y="213" fill="#f8c545" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="900" letter-spacing="-1">FIELDWORK</text>
+</g>
+
+</svg>

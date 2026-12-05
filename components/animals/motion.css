@@ -1,0 +1,92 @@
+html[data-shelter-reduced],
+html[data-shelter-reduced] *,
+html[data-shelter-reduced] *::before,
+html[data-shelter-reduced] *::after {
+  scroll-behavior: auto !important;
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+}
+
+.motion-settings {
+  display: inline-block;
+  position: relative;
+  font: inherit;
+  font-size: 0.75rem;
+  text-align: left;
+}
+
+.motion-settings summary {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  gap: 0.35rem;
+  cursor: pointer;
+  list-style: none;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.motion-settings summary::-webkit-details-marker {
+  display: none;
+}
+
+.site-footer .motion-settings {
+  margin-inline-start: auto;
+}
+
+.motion-settings-options {
+  position: absolute;
+  z-index: 1;
+  inset: auto 0 calc(100% + 0.25rem) auto;
+  min-width: 11rem;
+  width: max-content;
+  max-width: min(14rem, calc(100vw - 2rem));
+  padding: 0.2rem 0.65rem;
+  background: #fff5e6;
+  color: #202020;
+  border: 1px solid currentColor;
+  box-shadow: 3px 3px #202020;
+}
+
+.motion-settings-options button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  gap: 0.55rem;
+  min-height: 44px;
+  padding: 0.15rem 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.motion-settings-options button + button {
+  border-top: 1px solid #e8dccb;
+}
+
+.motion-settings-options button span {
+  min-width: 2.1rem;
+  padding: 0.13em 0.5em;
+  border: 1px solid currentColor;
+  border-radius: 1em;
+  text-align: center;
+}
+
+.motion-settings-options button[aria-pressed="true"] span {
+  background: #ff7a30;
+}
+
+.motion-settings-options button:disabled {
+  cursor: default;
+}
+
+.motion-settings-options small {
+  display: block;
+  max-width: 15rem;
+  margin: 0 0 0.5rem;
+  line-height: 1.4;
+}

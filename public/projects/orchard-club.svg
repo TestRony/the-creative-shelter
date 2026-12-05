@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img">
+  <title>Orchard Club Golden Apple and Green Pear cans</title>
+  <defs>
+    <filter id="shadow" x="-50%" y="-50%" width="220%" height="220%">
+      <feDropShadow dx="6" dy="19" stdDeviation="13" flood-color="#1a1022" flood-opacity=".27"/>
+    </filter>
+    <linearGradient id="paper" x2="1" y2="1">
+      <stop stop-color="#fff" stop-opacity=".23"/>
+      <stop offset=".5" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#191225" stop-opacity=".10"/>
+    </linearGradient>
+
+  </defs>
+  <rect width="800" height="600" fill="#e1db91"/>
+
+<circle cx="649" cy="50" r="231" fill="#f4e393"/>
+<circle cx="128" cy="541" r="228" fill="#ccd47f"/>
+<path d="M0 491 782 392l18 208H0Z" fill="#c3c879" opacity=".5"/>
+
+<g transform="translate(172 155) rotate(-18 80 146) scale(1.12)" filter="url(#shadow)">
+  <path d="M12 41Q10 21 26 13h119q17 7 16 28v234q0 17-14 22H26q-14-5-14-22Z" fill="#eac954"/>
+  <path d="M32 3h110l11 10q-66 8-131 0Z" fill="#d2d2b0"/>
+  <ellipse cx="87" cy="7" rx="58" ry="7" fill="#ecedcb"/>
+  <ellipse cx="87" cy="7" rx="10" ry="2" fill="#969878"/>
+  <path d="M12 275q70 10 149 0v6q0 12-14 16H26q-14-5-14-17Z" fill="#b9b793"/>
+  <path d="M13 43q71-10 148 0M13 271q80 12 147 0" fill="none" stroke="#364737" stroke-opacity=".3" stroke-width="2"/>
+  <text x="23" y="88" fill="#364737" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="900" letter-spacing="-1.2">ORCHARD</text>
+  <text x="23" y="112" fill="#364737" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="900" letter-spacing="-1.2">CLUB</text>
+  <g transform="translate(91 192) rotate(-17)">
+    <circle r="43" fill="#d5a13a"/>
+    <path d="M0 0 0-43A43 43 0 0 1 42 9Z" fill="#364737"/>
+    <path d="M0-44q-16-22-43-10 12 25 43 10Z" fill="#364737"/>
+    <path d="M-17 15h36M-3 9l-9 21m23-21 4 21" stroke="#364737" stroke-width="2.4"/>
+  </g>
+  <text x="25" y="264" fill="#364737" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="700" letter-spacing="1">GOLDEN APPLE</text>
+  <path d="M12 41Q10 21 26 13h119q17 7 16 28v234q0 17-14 22H26q-14-5-14-22Z" fill="url(#paper)"/>
+</g>
+
+<g transform="translate(441 155) rotate(19 80 146) scale(1.12)" filter="url(#shadow)">
+  <path d="M12 41Q10 21 26 13h119q17 7 16 28v234q0 17-14 22H26q-14-5-14-22Z" fill="#d9dc84"/>
+  <path d="M32 3h110l11 10q-66 8-131 0Z" fill="#d2d2b0"/>
+  <ellipse cx="87" cy="7" rx="58" ry="7" fill="#ecedcb"/>
+  <ellipse cx="87" cy="7" rx="10" ry="2" fill="#969878"/>
+  <path d="M12 275q70 10 149 0v6q0 12-14 16H26q-14-5-14-17Z" fill="#b9b793"/>
+  <path d="M13 43q71-10 148 0M13 271q80 12 147 0" fill="none" stroke="#364737" stroke-opacity=".3" stroke-width="2"/>
+  <text x="23" y="88" fill="#364737" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="900" letter-spacing="-1.2">ORCHARD</text>
+  <text x="23" y="112" fill="#364737" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="900" letter-spacing="-1.2">CLUB</text>
+  <g transform="translate(91 192) rotate(-17)">
+    <circle r="43" fill="#a9b65f"/>
+    <path d="M0 0 0-43A43 43 0 0 1 42 9Z" fill="#364737"/>
+    <path d="M0-44q-16-22-43-10 12 25 43 10Z" fill="#364737"/>
+    <path d="M-17 15h36M-3 9l-9 21m23-21 4 21" stroke="#364737" stroke-width="2.4"/>
+  </g>
+  <text x="25" y="264" fill="#364737" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="700" letter-spacing="1">GREEN PEAR</text>
+  <path d="M12 41Q10 21 26 13h119q17 7 16 28v234q0 17-14 22H26q-14-5-14-22Z" fill="url(#paper)"/>
+</g>
+<circle cx="646" cy="465" r="61" fill="#f5df74" filter="url(#shadow)"/>
+<circle cx="646" cy="465" r="52" fill="#f8e9a3"/>
+<path d="M646 465 646 413m0 52 41-33m-41 33 51 17m-51-17 28 43m-28-43-31 41m31-41-52 10m52-10-40-35" stroke="#e0c66b" stroke-width="3"/>
+
+</svg>

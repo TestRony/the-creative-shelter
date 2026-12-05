@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img">
+  <title>Small Wonders field guide with blue moth illustrations</title>
+  <defs>
+    <filter id="shadow" x="-50%" y="-50%" width="220%" height="220%">
+      <feDropShadow dx="6" dy="19" stdDeviation="13" flood-color="#1a1022" flood-opacity=".27"/>
+    </filter>
+    <linearGradient id="paper" x2="1" y2="1">
+      <stop stop-color="#fff" stop-opacity=".23"/>
+      <stop offset=".5" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#191225" stop-opacity=".10"/>
+    </linearGradient>
+
+  </defs>
+  <rect width="800" height="600" fill="#829eb0"/>
+
+<path d="M0 350 800 82v518H0Z" fill="#617d96" opacity=".59"/>
+<g transform="translate(104 101) rotate(-9 300 165)" filter="url(#shadow)">
+  <path d="m0 20 293 9 302-14v337L299 363 0 349Z" fill="#344e66"/>
+  <path d="M15 19q155-10 283 16l3 312Q144 323 15 344Z" fill="#f1e8d6"/>
+  <path d="M298 35q124-30 284-17v325q-157-17-281 4Z" fill="#d6e2e4"/>
+  <path d="M293 36v303m10-304v311" stroke="#b8bbb4" stroke-width="1.5"/>
+  <text x="44" y="122" fill="#314d65" font-family="Arial, Helvetica, sans-serif" font-size="50" font-weight="900" letter-spacing="-2">SMALL</text>
+  <text x="41" y="175" fill="#314d65" font-family="Arial, Helvetica, sans-serif" font-size="45" font-weight="900" letter-spacing="-3">WONDERS</text>
+  <text x="44" y="207" fill="#3f5264" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" letter-spacing="1">A FIELD GUIDE FOR CURIOUS EYES</text>
+  <path d="M46 235h130m-130 13h151m-151 13h112m-112 13h139" fill="none" stroke="#879098" stroke-width="2"/>
+
+<g transform="translate(441 163) scale(1.18)">
+  <path d="M0 11Q-37-56-78-41-111-31-78 9-58 29-22 18-67 26-50 57-25 64-7 35L0 25 7 35Q25 64 50 57 67 26 22 18 58 29 78 9 111-31 78-41 37-56 0 11Z" fill="#496b84"/>
+  <path d="M-65-17Q-35-14-11 11m76-28Q35-14 11 11M-37 42l25-21m49 21L12 21" fill="none" stroke="#d6e2e4" stroke-width="2"/>
+  <path d="M0 1v30m0-27q-7-17-16-17M0 4q7-17 16-17" fill="none" stroke="#d6e2e4" stroke-linecap="round" stroke-width="3"/>
+  <circle cx="-42" cy="-4" r="4" fill="#d6e2e4"/>
+  <circle cx="42" cy="-4" r="4" fill="#d6e2e4"/>
+</g>
+
+<g transform="translate(442 259) scale(0.39)">
+  <path d="M0 11Q-37-56-78-41-111-31-78 9-58 29-22 18-67 26-50 57-25 64-7 35L0 25 7 35Q25 64 50 57 67 26 22 18 58 29 78 9 111-31 78-41 37-56 0 11Z" fill="#718da1"/>
+  <path d="M-65-17Q-35-14-11 11m76-28Q35-14 11 11M-37 42l25-21m49 21L12 21" fill="none" stroke="#d6e2e4" stroke-width="2"/>
+  <path d="M0 1v30m0-27q-7-17-16-17M0 4q7-17 16-17" fill="none" stroke="#d6e2e4" stroke-linecap="round" stroke-width="3"/>
+  <circle cx="-42" cy="-4" r="4" fill="#d6e2e4"/>
+  <circle cx="42" cy="-4" r="4" fill="#d6e2e4"/>
+</g>
+  <text x="355" y="311" fill="#334d65" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="700" letter-spacing="1">FIG 01   /   THE NIGHT GARDEN</text>
+  <path d="M44 312h22m492-3h-22" stroke="#627f94"/>
+</g>
+
+</svg>

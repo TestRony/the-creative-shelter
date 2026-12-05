@@ -1,0 +1,25 @@
+THE CREATIVE SHELTER
+Editable résumé template
+
+[Designer name]
+[Professional email] · [Portfolio URL] · [Location, if relevant]
+
+PROFILE
+[One or two lines about your design practice and specialisations.]
+
+EXPERIENCE
+[Role title] · [Studio or organisation]
+[Start month/year] – [End month/year or Present]
+- [Main responsibility or area of design work.]
+- [Selected achievement, with verified results if available.]
+- [Relevant project link.]
+
+SELECTED PROJECTS
+[Project title] · [Role, category and year] · [Project link]
+[One line about the brief, your contribution and verified outcome.]
+
+TOOLS
+[Tools you use in your practice.]
+
+EDUCATION
+[Programme, institution and year, if applicable.]

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 660" fill="none">
+  <defs>
+    <pattern id="grain" width="31" height="28" patternUnits="userSpaceOnUse">
+      <path d="M3 7h1m14-4h2m7 12h1M8 14h2m-5 9h1m11 1h2m7 1h1" stroke="#202020" stroke-opacity=".22" stroke-width=".85" stroke-linecap="round"/>
+    </pattern>
+    <pattern id="dots" width="7" height="7" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#202020" opacity=".47"/>
+      <circle cx="5.5" cy="5.5" r=".7" fill="#202020" opacity=".29"/>
+    </pattern>
+    <pattern id="hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(21)">
+      <path d="M0 0v9" stroke="#ff7a30" stroke-width="1.5"/>
+    </pattern>
+    <clipPath id="portrait"><path d="M19 19h602v622H19z"/></clipPath>
+  </defs>
+  <path fill="#FF7A30" d="M0 0h640v660H0z"/>
+  <path fill="url(#grain)" d="M0 0h640v660H0z"/>
+  <path d="M19 19h602v622H19z" stroke="#202020" stroke-opacity=".52"/>
+  <g clip-path="url(#portrait)">
+    <circle cx="326" cy="285" r="209" fill="#fff5e6"/>
+    <circle cx="347" cy="292" r="202" stroke="#202020" stroke-opacity=".65" stroke-width="1.5"/>
+    <circle cx="320" cy="285" r="195" fill="url(#grain)" opacity=".6"/>
+    <path d="M124 368a212 212 0 0 0 286 115 212 212 0 0 1-88 18A212 212 0 0 1 124 368Z" fill="url(#dots)"/>
+    <path d="M51 507C83 401 229 455 287 394s27-177 112-235c87-59 175-26 220 19" stroke="#202020" stroke-opacity=".52" stroke-width="1.5" stroke-dasharray="3 7"/>
+    <path d="M496 97h53m-26.5-26.5v53M135 418h29m-14.5-14.5v29M507 395h27m-13.5-13.5v27" stroke="#202020" stroke-width="1.5"/>
+    <path d="M505 113l34-32m-34 1 33 31" stroke="#202020" stroke-opacity=".45"/>
+    <path d="M158 178l30-16m-34 7 29-15m-23 35 30-16" stroke="#FF7A30" stroke-width="2" stroke-linecap="round"/>
+    <path d="M138 318c5 7 11 9 20 7m-13 9c4 5 9 7 14 4m-8 10 8 2" stroke="#202020" stroke-width="1.4" stroke-linecap="round"/>
+    <path d="M181 660c13-82 55-146 134-184 18-9 30-38 27-82l-26-65 100-57c-9 90 11 146 62 179 69 44 120 113 150 209H181Z" fill="#202020"/>
+    <path d="M313 480c-31 24-39 43-48 77 53-27 95-45 156-44 64 1 119 44 167 97-24-74-65-126-109-154-62-37-66-105-63-184l-100 57 26 65c3 48-13 75-29 86Z" fill="url(#hatch)" opacity=".7"/>
+    <path d="M268 584c83-42 186-47 291 25m-305 14c104-43 205-36 299 26M330 536c54-18 105-17 151 0" stroke="#fff5e6" stroke-width="2.5" stroke-opacity=".85" stroke-linecap="round"/>
+    <path d="M356 386c-17 13-39 34-73 32l-31-14c-4-3-5-14-4-23-9-1-10-8-7-14-7-1-13-6-10-13l1-10-20-9c-7-3-7-9-3-15l30-38c1-36 15-74 45-97 39-32 101-33 136 7 32 36 22 106-5 146l-17 31c-15 23-44 39-42 17Z" fill="#e8dccb" stroke="#202020" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M289 410c37-1 52-18 65-32l-5-33 28-20 35 8-14 36c-15 24-40 38-45 26l-27 21-37 3V410Z" fill="url(#dots)" opacity=".85"/>
+    <path d="M236 276c9-10 22-14 37-9m-30 17c7-4 14-3 20 1m-16 63 15 1m-14 33c11 1 17-1 21-4" stroke="#202020" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M259 302l8 5m4-6 8 4m2-6 7 3" stroke="#ff7a30" stroke-width="2" stroke-linecap="round"/>
+    <path d="M243 250c1-43 26-79 63-95 48-22 88-13 119 14 32 27 47 72 39 113 34 51 23 102-2 114 4-26-2-40-14-51 6 29-2 54-16 68 5-45-15-69-30-87-11-13-20-27-25-56-29 11-64-4-80-28-11 3-35 14-54 8Z" fill="#202020" stroke="#202020" stroke-width="3"/>
+    <path d="M279 213c35 22 87 31 128 11m-106-34c47 18 80 16 112 5m-102 37c40 16 80 12 104-2m-70-68c38-6 68 7 84 26m-15 66c21 22 30 48 26 80m-13-103c30 22 40 62 32 88" stroke="#ff7a30" stroke-opacity=".82" stroke-width="2.8" stroke-linecap="round"/>
+    <path d="M352 287c1-21 18-35 37-30 21 6 23 42 4 56-11 8-20 3-25-5" fill="#e8dccb" stroke="#202020" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M362 291c4-15 12-21 22-18 7 2 8 12 1 20" stroke="#202020" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M384 320c2 11-7 19-18 15-9-3-11-12-7-20" stroke="#202020" stroke-width="3" stroke-linecap="round"/>
+    <path d="M381 322c0 12-13 15-19 7" stroke="#ff7a30" stroke-width="2" stroke-linecap="round"/>
+    <path d="M55 557h114M55 567h73M55 577h96" stroke="#202020" stroke-opacity=".75" stroke-width="1.3" stroke-linecap="round"/>
+    <path d="M548 274c20 10 26 24 20 41s-21 23-42 17c15-4 23-10 26-22 3-11 1-22-4-36Z" stroke="#202020" stroke-width="1.5"/>
+    <path fill="url(#grain)" d="M19 19h602v622H19z"/>
+  </g>
+  <path d="M13 26V13h13m588 0h13v13m0 608v13h-13m-588 0H13v-13" stroke="#202020" stroke-width="1.6"/>
+</svg>

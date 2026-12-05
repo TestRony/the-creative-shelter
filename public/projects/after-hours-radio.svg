@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img">
+  <title>After Hours Radio editorial campaign posters</title>
+  <defs>
+    <filter id="shadow" x="-50%" y="-50%" width="220%" height="220%">
+      <feDropShadow dx="6" dy="19" stdDeviation="13" flood-color="#1a1022" flood-opacity=".27"/>
+    </filter>
+    <linearGradient id="paper" x2="1" y2="1">
+      <stop stop-color="#fff" stop-opacity=".23"/>
+      <stop offset=".5" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#191225" stop-opacity=".10"/>
+    </linearGradient>
+
+  </defs>
+  <rect width="800" height="600" fill="#ac97e2"/>
+
+<path d="M0 440 800 296V600H0Z" fill="#9984d9"/>
+<g transform="translate(358 133) rotate(13 128 180)" filter="url(#shadow)">
+  <rect width="259" height="354" fill="#292144"/>
+  <circle cx="120" cy="156" r="95" stroke="#9d80ee" stroke-width="2" fill="none"/>
+  <circle cx="120" cy="156" r="72" stroke="#9d80ee" stroke-width="2" fill="none"/>
+  <circle cx="120" cy="156" r="49" stroke="#9d80ee" stroke-width="2" fill="none"/>
+  <circle cx="120" cy="156" r="26" fill="#9d80ee"/>
+  <path d="M28 156h173M120 52v208" stroke="#9d80ee" stroke-width="2"/>
+  <text x="27" y="300" fill="#c3afea" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="900" letter-spacing="-1">AFTER HOURS</text>
+  <text x="27" y="324" fill="#c3afea" font-family="Arial, Helvetica, sans-serif" font-size="8" font-weight="700" letter-spacing="1.1">INDEPENDENT RADIO  /  NIGHT SERVICE</text>
+</g>
+<g transform="translate(130 78) rotate(-10 144 214)" filter="url(#shadow)">
+  <rect width="284" height="428" fill="#c8b7fa"/>
+  <rect x="16" y="16" width="252" height="396" fill="none" stroke="#2c194c" stroke-width="1"/>
+  <path d="M16 46h252M16 267h252M16 385h252" stroke="#2c194c" stroke-width="1"/>
+  <text x="27" y="36" fill="#2c194c" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="900" letter-spacing="1">AH  /  FM</text>
+  <text x="160" y="36" fill="#2c194c" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="900" letter-spacing="1">NIGHT SIGNAL 001</text>
+  <text x="25" y="143" fill="#291645" font-family="Arial, Helvetica, sans-serif" font-size="77" font-weight="900" letter-spacing="-5">AFTER</text>
+  <text x="25" y="218" fill="#291645" font-family="Arial, Helvetica, sans-serif" font-size="71" font-weight="900" letter-spacing="-5">HOURS</text>
+  <path d="M31 325h37l14-20 25 55 17-68 18 49 16-29 14 13h81" fill="none" stroke="#351a5b" stroke-width="4"/>
+  <text x="26" y="401" fill="#2c194c" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="700" letter-spacing="1">04:00 AM  /  ALL FREQUENCIES WELCOME</text>
+</g>
+
+</svg>
