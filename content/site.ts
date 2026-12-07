@@ -4,7 +4,7 @@ export const site = {
   description: "An illustrated graphic design portfolio for curious people. Six shelter rooms house experiments in identity, packaging, illustration and more.",
   url: process.env.SITE_URL || "",
   designer: {
-    name: "Your Name",
+    name: "Kunal Sant",
     portrait: "",
     portraitAlt: "",
     resume: "",
